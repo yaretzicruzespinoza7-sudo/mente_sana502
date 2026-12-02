@@ -4,7 +4,7 @@
 
 ### HECHA POR: MELISSA YARETZI CRUZ ESPINOZA
 
-*BIENESTAR EMOCIONAL Y REGISTRO ANÓNIMO DE EMOCIONES* [link de la pagina](http://localhost/phpmyadmin/index.php?route=/import)
+*BIENESTAR EMOCIONAL Y REGISTRO ANÓNIMO DE EMOCIONES*
 
 ![Mente Sana](https://media.istockphoto.com/id/1257969545/vector/mental-health-concept-man-with-healthy-mind.jpg?s=612x612&w=0&k=20&c=dKNfWYoy4ONydwx-LGQTJX-VrDhv3l6t3wg7dOA0Rio=)
 
