@@ -20,7 +20,7 @@
 2. Enviar el formulario para validar el token de sesión y guardar el registro en la base de datos.
 3. Consultar los consejos y recursos de apoyo cargados dinámicamente en la página.
 
-> Esta aplicación web fue diseñada para promover el bienestar emocional y registrar estados de ánimo de forma sencilla y anónima utilizando PHP (PDO), MySQL, HTML5 y CSS3.
+# Esta aplicación web fue diseñada para promover el bienestar emocional y registrar estados de ánimo de forma sencilla y anónima utilizando PHP (PDO), MySQL, HTML5 y CSS3.
 
 ## Estructura del proyecto
 
