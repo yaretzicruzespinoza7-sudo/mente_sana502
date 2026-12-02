@@ -8,7 +8,7 @@
 
 ![Mente Sana](https://media.istockphoto.com/id/1257969545/vector/mental-health-concept-man-with-healthy-mind.jpg?s=612x612&w=0&k=20&c=dKNfWYoy4ONydwx-LGQTJX-VrDhv3l6t3wg7dOA0Rio=)
 
-### Funcionalidades principales:
+### Funciones principales:
 
 - Información clara sobre salud mental (bienestar emocional, autoestima y manejo del estrés)
 - Registro anónimo de emociones e intensidad (del 1 al 5) con protección por token
@@ -24,11 +24,11 @@
 
 ## Estructura del proyecto y comandos Git
 
-- `index.php` — Vista principal que genera el token de sesión, muestra el formulario y carga consejos y recursos desde MySQL.
-- `guardar.php` — Valida el token CSRF, la emoción y la intensidad, e inserta el registro en la tabla `emociones`.
-- `conexion.php` — Establece la conexión segura a la base de datos `mente_sana` mediante PDO.
-- `estilo.css` — Hoja de estilos principal con diseño adaptable para escritorio y dispositivos móviles.
-- `base_datos.sql` — Script SQL para crear la base de datos `mente_sana`, sus tablas y los datos iniciales.
+- `index.php` : Vista principal que genera el token de sesión, muestra el formulario y carga consejos y recursos desde MySQL.
+- `guardar.php` :Valida el token CSRF, la emoción y la intensidad, e inserta el registro en la tabla `emociones`.
+- `conexion.php` :Establece la conexión segura a la base de datos `mente_sana` mediante PDO.
+- `estilo.css` :Hoja de estilos principal con diseño adaptable para escritorio y dispositivos móviles.
+- `base_datos.sql` : Script SQL para crear la base de datos `mente_sana`, sus tablas y los datos iniciales.
 
 ## Consulta dentro de index.php
 
