@@ -2,7 +2,7 @@
 
 ## ESTA PÁGINA ES UN SISTEMA WEB PARA EL BIENESTAR EMOCIONAL Y REGISTRO DE EMOCIONES
 
-### HECHA POR: MELISSA YARETZI CRUZ ESPINOZA
+### HECHO POR: MELISSA YARETZI CRUZ ESPINOZA
 
 *BIENESTAR EMOCIONAL Y REGISTRO ANÓNIMO DE EMOCIONES*
 
@@ -14,7 +14,7 @@
 - Registro anónimo de emociones e intensidad (del 1 al 5) con protección por token
 - Visualización dinámica de consejos de autocuidado y recursos de ayuda desde la base de datos
 
-### Flujo de uso del sistema:
+### uso del sistema:
 
 1. Seleccionar una emoción y su nivel de intensidad (del 1 al 5) en **Mi registro de emociones**.
 2. Enviar el formulario para validar el token de sesión y guardar el registro en la base de datos.
