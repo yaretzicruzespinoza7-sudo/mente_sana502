@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!--
+  Página principal de Mente Sana para información y registro emocional.
+  Autora: Melissa Yaretzi Cruz Espinoza
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mente Sana | Bienestar emocional</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <!-- Barra de navegación superior -->
+    <header class="encabezado">
+        <a href="#inicio" class="logo">Mente Sana</a>
+
+        <nav class="barra-opciones" aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#informacion">Información</a>
+            <a href="#emociones">Mis emociones</a>
+            <a href="#consejos">Consejos</a>
+            <a href="#ayuda">Ayuda</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Portada principal -->
+        <section class="principal" id="inicio">
+            <div class="principal-contenido">
+                <p class="etiqueta">TU BIENESTAR ES IMPORTANTE</p>
+
+                <h1>Cuida tu mente,<br>transforma tu vida.</h1>
+
+                <p>
+                    Un espacio para aprender sobre salud mental,
+                    expresar tus emociones y descubrir la importancia
+                    de cuidar de ti.
+                </p>
+
+                <a href="#emociones" class="boton">
+                    Registrar mis emociones
+                </a>
+            </div>
+
+            <div class="ilustracion">
+                <img src="escuela.jpg" alt="Fotografía de nuestra escuela" class="imagen-escuela">
+                <p>Respira. Descansa. Cuídate.</p>
+            </div>
+        </section>
+
+        <!-- Información general sobre salud mental -->
+        <section class="seccion" id="informacion">
+            <p class="etiqueta">CONÓCETE Y CUÍDATE</p>
+
+            <h2>¿Qué es la salud mental?</h2>
+
+            <p class="texto-centro">
+                La salud mental es parte fundamental del bienestar
+                de las personas. Influye en nuestra manera de pensar,
+                sentir, relacionarnos y enfrentar las situaciones
+                de la vida.
+            </p>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Bienestar emocional</h3>
+                    <p>
+                        Reconocer y expresar nuestras emociones
+                        de una manera saludable.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Autoestima</h3>
+                    <p>
+                        Aprender a valorarnos, respetarnos
+                        y reconocer nuestras cualidades.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Manejo del estrés</h3>
+                    <p>
+                        Identificar situaciones de tensión
+                        y desarrollar hábitos saludables.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Formulario anónimo de registro de emociones -->
+        <section class="seccion registro" id="emociones">
+            <p class="etiqueta">CONOCE CÓMO TE SIENTES</p>
+
+            <h2>Mi registro de emociones</h2>
+
+            <p>
+                Dedica un momento para reconocer cómo te sientes hoy.
+            </p>
+
+            <form action="#" method="POST">
+                <label for="emocion">¿Cómo te sientes hoy?</label>
+                <select name="emocion" id="emocion" required>
+                    <option value="">Selecciona una emoción</option>
+                    <option value="Feliz">Feliz</option>
+                    <option value="Tranquilo/a">Tranquilo/a</option>
+                    <option value="Triste">Triste</option>
+                    <option value="Estresado/a">Estresado/a</option>
+                    <option value="Preocupado/a">Preocupado/a</option>
+                    <option value="Enojado/a">Enojado/a</option>
+                </select>
+
+                <label for="intensidad">¿Qué intensidad tiene tu emoción?</label>
+                <select name="intensidad" id="intensidad" required>
+                    <option value="">Selecciona del 1 al 5</option>
+                    <option value="1">1 - Muy baja</option>
+                    <option value="2">2 - Baja</option>
+                    <option value="3">3 - Moderada</option>
+                    <option value="4">4 - Alta</option>
+                    <option value="5">5 - Muy alta</option>
+                </select>
+
+                <button type="submit" class="boton">
+                    Guardar mi registro
+                </button>
+            </form>
+
+            <p class="nota">
+                El registro es anónimo; no te preocupes por tu información.
+            </p>
+        </section>
+
+        <!-- Consejos prácticos de autocuidado -->
+        <section class="seccion" id="consejos">
+            <p class="etiqueta">PEQUEÑOS HÁBITOS, GRANDES CAMBIOS</p>
+
+            <h2>Consejos para cuidar tu salud mental</h2>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Descansa correctamente</h3>
+                    <p>Mantén horarios regulares de sueño y permite que tu cuerpo descanse.</p>
+                    <small>Autocuidado</small>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Expresa tus emociones</h3>
+                    <p>Hablar con alguien de confianza puede ayudarte a expresar lo que sientes.</p>
+                    <small>Emociones</small>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Realiza actividad física</h3>
+                    <p>Caminar o realizar movimiento diariamente puede favorecer tu bienestar.</p>
+                    <small>Bienestar</small>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Tómate un descanso</h3>
+                    <p>Dedica algunos minutos a respirar tranquilamente y desconectarte de tus actividades.</p>
+                    <small>Relajación</small>
+                </article>
+            </div>
+        </section>
+
+        <!-- Opciones de apoyo y ayuda -->
+        <section class="seccion ayuda" id="ayuda">
+            <p class="etiqueta">NO ESTÁS SOLO/A</p>
+
+            <h2>¿Dónde puedo encontrar ayuda?</h2>
+
+            <p>
+                Pedir ayuda es un acto de valentía.
+                Si estás pasando por una situación difícil,
+                puedes acercarte a profesionales de salud mental.
+            </p>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Profesionales de psicología</h3>
+                    <p>Busca orientación con un profesional de salud mental.</p>
+                    <small>Centro de salud o institución profesional</small>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Centros de salud</h3>
+                    <p>Puedes acudir a un centro de salud para solicitar orientación.</p>
+                    <small>Servicios de salud de tu localidad</small>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Apoyo en emergencias</h3>
+                    <p>Si existe peligro inmediato, solicita ayuda de emergencia.</p>
+                    <small>Servicio de emergencias de tu localidad</small>
+                </article>
+            </div>
+
+            <p class="nota">
+                Proyecto elaborado por Alumnas del 502.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <h3>Mente Sana</h3>
+        <p>Promoviendo el cuidado y bienestar emocional.</p>
+        <p>Proyecto escolar PAEC</p>
+        <p>&copy; 2026 Mente Sana</p>
+    </footer>
+
+</body>
+
+</html>

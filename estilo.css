@@ -1,0 +1,291 @@
+/*
+ * Hoja de estilos principal del sistema web de bienestar y registro emocional.
+ * Autora: Melissa Yaretzi Cruz Espinoza
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7faf6;
+    color: #35483e;
+    line-height: 1.6;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+/* BARRA DE NAVEGACIÓN */
+.encabezado {
+    width: 100%;
+    background-color: #365f4b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.barra-opciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.barra-opciones a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.barra-opciones a:hover {
+    color: #c5dfc9;
+}
+
+/* SECCIÓN PRINCIPAL */
+.principal {
+    min-height: 490px;
+    padding: 70px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    background: linear-gradient(120deg, #e5f1e6, #f4eee5);
+}
+
+.principal-contenido {
+    max-width: 540px;
+}
+
+.etiqueta {
+    color: #71977a;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+h1 {
+    font-size: clamp(36px, 5vw, 55px);
+    line-height: 1.15;
+    color: #365b45;
+    margin-bottom: 20px;
+}
+
+.principal-contenido p {
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    background: #668e70;
+    color: #ffffff;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.boton:hover {
+    background: #42694e;
+    transform: translateY(-2px);
+}
+
+.ilustracion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 0 auto;
+}
+
+.imagen-escuela {
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.ilustracion p {
+    color: #547a64;
+    font-size: 15px;
+    text-align: center;
+}
+
+/* SECCIONES Y TARJETAS */
+.seccion {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #3f654c;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.texto-centro {
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.tarjeta {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 27px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e8eee7;
+}
+
+.tarjeta h3 {
+    color: #527b5c;
+    margin: 0 0 12px;
+}
+
+.tarjeta p {
+    font-size: 14px;
+}
+
+.tarjeta small {
+    display: block;
+    margin-top: 12px;
+    color: #73917a;
+}
+
+/* FORMULARIO DE EMOCIONES */
+.registro {
+    background: #eaf3e9;
+}
+
+form {
+    background: #ffffff;
+    max-width: 500px;
+    padding: 35px;
+    margin: 30px auto;
+    border-radius: 20px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 8px;
+}
+
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d3e0d3;
+    border-radius: 9px;
+    background: #fbfdfb;
+    color: #35483e;
+    font-size: 14px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 22px;
+}
+
+.exito {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 10px;
+    background: #d9efdc;
+    color: #315d3a;
+}
+
+.nota {
+    font-size: 12px;
+    color: #718276;
+    margin-top: 20px;
+}
+
+/* AYUDA Y PIE DE PÁGINA */
+.ayuda {
+    background: #f0f5ef;
+}
+
+footer {
+    background: #385c46;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .imagen-escuela {
+        width: 90%;
+        max-width: 350px;
+        height: 220px;
+    }
+}
+
+@media (max-width: 700px) {
+    .encabezado {
+        justify-content: center;
+    }
+
+    .barra-opciones {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .principal {
+        text-align: center;
+        justify-content: center;
+        padding: 55px 7%;
+    }
+
+    .seccion {
+        padding: 55px 6%;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+}
