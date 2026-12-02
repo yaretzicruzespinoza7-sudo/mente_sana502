@@ -11,7 +11,7 @@
 ### Funciones principales:
 
 - Información clara sobre salud mental (bienestar emocional, autoestima y manejo del estrés)
-- Registro anónimo de emociones e intensidad (del 1 al 5) con protección por token
+- Registro anónimo de emociones e intensidad (del 1 al 5) 
 - Visualización dinámica de consejos de autocuidado y recursos de ayuda desde la base de datos
 
 ### uso del sistema:
@@ -22,7 +22,7 @@
 
 > Esta aplicación web fue diseñada para promover el bienestar emocional y registrar estados de ánimo de forma sencilla y anónima utilizando PHP (PDO), MySQL, HTML5 y CSS3.
 
-## Estructura del proyecto y comandos Git
+## Estructura del proyecto
 
 - `index.php` : Vista principal que genera el token de sesión, muestra el formulario y carga consejos y recursos desde MySQL.
 - `guardar.php` :Valida el token CSRF, la emoción y la intensidad, e inserta el registro en la tabla `emociones`.
