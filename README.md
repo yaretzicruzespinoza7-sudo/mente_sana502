@@ -32,7 +32,6 @@
 
 ## Consulta dentro de index.php
 
-```bash
-SELECT titulo, descripcion, categoria FROM consejos ORDER BY id_consejo;
-SELECT nombre, descripcion, contacto FROM recursos ORDER BY id_recurso;
-```
+
+-SELECT titulo, descripcion, categoria FROM consejos ORDER BY id_consejo;
+-SELECT nombre, descripcion, contacto FROM recursos ORDER BY id_recurso;
